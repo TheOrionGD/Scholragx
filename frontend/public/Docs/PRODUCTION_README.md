@@ -1,4 +1,4 @@
-# ScholarAI - AI-Powered Academic Business Intelligence Platform
+# Scholragx - AI-Powered Academic Business Intelligence Platform
 
 A production-ready full-stack application that processes academic documents, analyzes them semantically, stores embeddings, and enables contextual AI chat using Gemini and Groq APIs.
 

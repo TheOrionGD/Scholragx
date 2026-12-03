@@ -42,8 +42,8 @@ export default function DashboardNavbar() {
       resetStore();
       
       // 3. Clear session storage ID to force a new one on next session
-      sessionStorage.removeItem('scholarai_session_id');
-      localStorage.removeItem('scholarai_session_id'); // Cleanup legacy if exists
+      sessionStorage.removeItem('scholragx_session_id');
+      localStorage.removeItem('scholragx_session_id'); // Cleanup legacy if exists
       
       toast.success("Mission session cleared successfully.");
       
@@ -53,8 +53,8 @@ export default function DashboardNavbar() {
       console.error("Logout failed:", error);
       // Fallback: still clear local data and navigate
       resetStore();
-      sessionStorage.removeItem('scholarai_session_id');
-      localStorage.removeItem('scholarai_session_id');
+      sessionStorage.removeItem('scholragx_session_id');
+      localStorage.removeItem('scholragx_session_id');
       navigate("/");
     }
   };

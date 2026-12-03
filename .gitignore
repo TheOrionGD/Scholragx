@@ -1,4 +1,4 @@
-# ScholarAI Enterprise System .gitignore
+# Scholragx Enterprise System .gitignore
 # Cohesive, multi-environment ignore file designed for modern Node.js, Vite, Python, and Database operations.
 
 # ==========================================
@@ -6,7 +6,7 @@
 # ==========================================
 node_modules/
 backend/venv/
-backend/ScholarAI/
+backend/Scholragx/
 frontend/node_modules/
 .venv/
 venv/

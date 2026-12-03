@@ -1,8 +1,8 @@
-# ScholarAI — Advanced Research Assistant System
+# Scholragx — Advanced Research Assistant System
 
-[![Version](https://img.shields.io/badge/version-2.1.3-blue.svg)](https://github.com/OrionGD/ScholarAI)
+[![Version](https://img.shields.io/badge/version-2.1.3-blue.svg)](https://github.com/OrionGD/Scholragx)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Web-orange.svg)](https://github.com/OrionGD/ScholarAI)
+[![Platform](https://img.shields.io/badge/platform-Web-orange.svg)](https://github.com/OrionGD/Scholragx)
 [![React](https://img.shields.io/badge/React-19.2.4-61DAFB?logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8.2-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -15,8 +15,8 @@
 [![Vite](https://img.shields.io/badge/Vite-8.0.8-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Groq](https://img.shields.io/badge/Groq-API-F55036?logo=groq&logoColor=white)](https://groq.com/)
 [![Gemini](https://img.shields.io/badge/Gemini-API-8E75B2?logo=googlegemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
-[![RAG](https://img.shields.io/badge/RAG-Enabled-FF6F00?logo=openai&logoColor=white)](https://github.com/OrionGD/ScholarAI)
-[![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red.svg)](https://github.com/OrionGD/ScholarAI)
+[![RAG](https://img.shields.io/badge/RAG-Enabled-FF6F00?logo=openai&logoColor=white)](https://github.com/OrionGD/Scholragx)
+[![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red.svg)](https://github.com/OrionGD/Scholragx)
 
 > **Production-grade Retrieval-Augmented Generation (RAG) platform for academic research and institutional knowledge management.**
 
@@ -66,9 +66,9 @@
 
 ## Executive Summary
 
-ScholarAI (Advanced Research Assistant System) is a production-grade academic research platform designed to transform how scholars, research institutions, and knowledge-driven organizations process, analyze, and synthesize academic literature. By integrating state-of-the-art Large Language Models with high-performance vector search, ScholarAI converts static document libraries into dynamic, queryable knowledge ecosystems.
+Scholragx (Advanced Research Assistant System) is a production-grade academic research platform designed to transform how scholars, research institutions, and knowledge-driven organizations process, analyze, and synthesize academic literature. By integrating state-of-the-art Large Language Models with high-performance vector search, Scholragx converts static document libraries into dynamic, queryable knowledge ecosystems.
 
-The platform is architected as a modular, microservices-oriented system where each layer — from the Python-based machine learning engine to the React frontend — scales independently. At its core, ScholarAI implements a RAG pipeline that grounds all AI-generated insights in the user's document library, drastically reducing hallucination risk and providing verifiable citations for every claim.
+The platform is architected as a modular, microservices-oriented system where each layer — from the Python-based machine learning engine to the React frontend — scales independently. At its core, Scholragx implements a RAG pipeline that grounds all AI-generated insights in the user's document library, drastically reducing hallucination risk and providing verifiable citations for every claim.
 
 ### Key Value Propositions
 
@@ -92,7 +92,7 @@ The platform is architected as a modular, microservices-oriented system where ea
 
 ### Competitive Differentiation
 
-| Capability | ScholarAI | Traditional Search | Generic LLM Chatbots |
+| Capability | Scholragx | Traditional Search | Generic LLM Chatbots |
 | :--- | :--- | :--- | :--- |
 | **Source Grounding** | Every response cites specific documents and page numbers | Citation lists only; no contextual grounding | No source verification; high hallucination risk |
 | **Semantic Retrieval** | Cross-terminology matching via vector embeddings | Exact keyword dependency | No document-specific retrieval |
@@ -259,7 +259,7 @@ For infrastructure-as-code examples and detailed deployment procedures, see [PRO
 
 ## API Overview
 
-ScholarAI exposes a comprehensive REST API organized into logical domains. All endpoints are publicly accessible in the current open-access release; no authentication headers or API keys are required.
+Scholragx exposes a comprehensive REST API organized into logical domains. All endpoints are publicly accessible in the current open-access release; no authentication headers or API keys are required.
 
 ### API Domain Summary
 
@@ -310,7 +310,7 @@ For OS-specific installation commands, Docker Compose manifests, and environment
 
 ### Configuration Categories
 
-ScholarAI configuration is managed through environment variables. The following categories govern platform behavior:
+Scholragx configuration is managed through environment variables. The following categories govern platform behavior:
 
 | Category | Key Variables | Purpose |
 | :--- | :--- | :--- |
@@ -334,7 +334,7 @@ For the complete variable reference and example `.env` files, see [PRODUCTION_RE
 
 ### Testing Philosophy
 
-ScholarAI follows a shift-left quality strategy where verification is integrated at every stage of the development pipeline. The goal is to detect defects before they reach production, reducing remediation cost and ensuring platform reliability.
+Scholragx follows a shift-left quality strategy where verification is integrated at every stage of the development pipeline. The goal is to detect defects before they reach production, reducing remediation cost and ensuring platform reliability.
 
 ### Test Pyramid
 
@@ -364,7 +364,7 @@ cd ../scripts && python test_endpoints.py
 
 ### Session-Isolated Platform Notice
 
-ScholarAI version 2.1.3 operates as a session-isolated open-access platform. The following privacy and security characteristics govern the current release:
+Scholragx version 2.1.3 operates as a session-isolated open-access platform. The following privacy and security characteristics govern the current release:
 
 - **Ephemeral Sessions:** No registration is required. Every user is assigned a unique, ephemeral session ID upon access.
 - **Data Isolation:** Uploaded documents, chat histories, and AI analyses are isolated to your specific session and are not visible to other users.
@@ -373,7 +373,7 @@ ScholarAI version 2.1.3 operates as a session-isolated open-access platform. The
 
 ### Production Hardening Roadmap
 
-Organizations deploying ScholarAI in production environments should implement the following controls:
+Organizations deploying Scholragx in production environments should implement the following controls:
 
 | Control | Current State | Target State | Priority |
 | :--- | :--- | :--- | :--- |
@@ -478,14 +478,14 @@ Organizations deploying ScholarAI in production environments should implement th
 
 ### Frequently Asked Questions
 
-**Q: Is an account required to use ScholarAI?**
+**Q: Is an account required to use Scholragx?**
 A: No. The current release is open-access and uses ephemeral session IDs to identify you. You can start using all features immediately without registration.
 
 **Q: Are uploaded documents private?**
 A: Yes, within the scope of your session. Documents and chat history are isolated to your session ID. Once you explicitly "Logout Mission" or the session expires, all associated data is purged from the system.
 
 **Q: Is document content used to train AI models?**
-A: No. ScholarAI uses Gemini and Groq APIs with data privacy configurations enabled. Uploaded content is used solely for session context and is not retained by third-party providers for model training.
+A: No. Scholragx uses Gemini and Groq APIs with data privacy configurations enabled. Uploaded content is used solely for session context and is not retained by third-party providers for model training.
 
 **Q: How should large document libraries be managed?**
 A: For libraries exceeding 50,000 documents, migrate from local ChromaDB to a managed vector database such as Pinecone or Chroma Cloud. Enable remote embeddings to offload compute from the application server.
@@ -515,7 +515,7 @@ A: For libraries exceeding 50,000 documents, migrate from local ChromaDB to a ma
 
 ## Contribution Guidelines
 
-ScholarAI welcomes contributions from the research and engineering community. To maintain code quality and platform stability, all contributions must follow the workflow below.
+Scholragx welcomes contributions from the research and engineering community. To maintain code quality and platform stability, all contributions must follow the workflow below.
 
 ### Contribution Workflow
 
@@ -539,7 +539,7 @@ ScholarAI welcomes contributions from the research and engineering community. To
 The repository is organized into three primary domains: backend services, frontend application, and documentation.
 
 ```text
-ScholarAI/
+Scholragx/
 ├── backend/                # FastAPI backend application
 │   ├── app/
 │   │   ├── api/            # API route handlers
@@ -630,7 +630,7 @@ This project is licensed under the **MIT License**. See the [LICENSE](../LICENSE
 
 ### Copyright
 
-Copyright 2026 ScholarAI Development Team. All rights reserved.
+Copyright 2026 Scholragx Development Team. All rights reserved.
 
 ---
 

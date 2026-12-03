@@ -55,7 +55,7 @@ export default function ApiReferencePage() {
             <div className="w-10 h-10 bg-gold-main rounded-xl flex items-center justify-center text-[#0E0E10] shadow-lg shadow-gold-main/20 border border-gold-main/10 group-hover:scale-105 transition-transform">
               <GraduationCap size={24} />
             </div>
-            <span className="font-bold text-2xl tracking-tight text-text-primary">ScholarAI</span>
+            <span className="font-bold text-2xl tracking-tight text-text-primary">Scholragx</span>
           </Link>
           <Link to="/documentation" className="flex items-center gap-2 text-text-muted hover:text-gold-main font-bold transition-all uppercase tracking-widest text-sm">
             <ArrowLeft size={16} />
@@ -87,7 +87,7 @@ export default function ApiReferencePage() {
             >
               <h1 className="text-4xl font-bold text-text-primary mb-6 tracking-tight text-glow-gold">API Reference</h1>
               <p className="text-lg text-text-muted leading-relaxed font-medium">
-                Integrate ScholarAI's intelligence into your own applications using our RESTful API.
+                Integrate Scholragx's intelligence into your own applications using our RESTful API.
               </p>
             </motion.div>
 
@@ -101,10 +101,10 @@ export default function ApiReferencePage() {
               </div>
               <div className="bg-bg-secondary rounded-3xl p-8 md:p-12 border border-silver-muted/20 shadow-lg metallic-card">
                 <p className="text-text-muted mb-6 leading-relaxed font-medium">
-                  ScholarAI uses secure, HTTP-only session cookies for authentication. No manual token management is required for browser-based requests. For API access, sessions are established via the login endpoint.
+                  Scholragx uses secure, HTTP-only session cookies for authentication. No manual token management is required for browser-based requests. For API access, sessions are established via the login endpoint.
                 </p>
                 <div className="bg-black/60 rounded-2xl p-6 font-mono text-sm text-gold-main border border-silver-muted/10 overflow-x-auto shadow-inner">
-                  <code>Set-Cookie: scholarai_session=&lt;SESSION_ID&gt;; HttpOnly; Secure; SameSite=Lax</code>
+                  <code>Set-Cookie: scholragx_session=&lt;SESSION_ID&gt;; HttpOnly; Secure; SameSite=Lax</code>
                 </div>
               </div>
             </section>
@@ -184,7 +184,7 @@ export default function ApiReferencePage() {
       {/* Footer */}
       <footer className="bg-bg-secondary border-t border-silver-muted/10 py-12">
         <div className="max-w-7xl mx-auto px-6 text-center">
-          <p className="text-text-muted font-bold uppercase tracking-[0.3em] text-[10px]">© 2026 ScholarAI. All rights reserved.</p>
+          <p className="text-text-muted font-bold uppercase tracking-[0.3em] text-[10px]">© 2026 Scholragx. All rights reserved.</p>
         </div>
       </footer>
     </div>

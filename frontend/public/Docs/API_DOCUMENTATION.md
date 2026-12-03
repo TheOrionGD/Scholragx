@@ -1,4 +1,4 @@
-# ScholarAI API Documentation
+# Scholragx API Documentation
 
 Complete API reference for the ARAS Platform
 
@@ -19,7 +19,7 @@ Returns the health status of the API.
 ```json
 {
   "status": "healthy",
-  "service": "ScholarAI API"
+  "service": "Scholragx API"
 }
 ```
 
@@ -32,7 +32,7 @@ Returns welcome message and API information.
 **Response:**
 ```json
 {
-  "message": "Welcome to ScholarAI API",
+  "message": "Welcome to Scholragx API",
   "version": "1.0.0",
   "documentation": "/docs"
 }

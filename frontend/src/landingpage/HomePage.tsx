@@ -253,7 +253,7 @@ export default function LandingPage() {
                       <span className="text-white/80">How does this model handle sparsity?</span>
                     </div>
                     <div className="flex items-start gap-3 pl-4 border-l-2 border-accent/30 py-1">
-                      <span className="text-accent/60 font-bold">[ScholarAI]:</span>
+                      <span className="text-accent/60 font-bold">[Scholragx]:</span>
                       <span className="text-text-secondary leading-relaxed italic">The system utilizes L1 regularization to enforce sparse weights, as detailed on page 14...</span>
                     </div>
                   </div>
@@ -386,7 +386,7 @@ export default function LandingPage() {
                   <span className="text-accent">Research Mission</span>
                 </h2>
                 <p className="text-xl text-text-secondary mb-12 max-w-xl leading-relaxed">
-                  Experience the future of academic intelligence. Launch the ScholarAI command terminal and transform your research workflow today.
+                  Experience the future of academic intelligence. Launch the Scholragx command terminal and transform your research workflow today.
                 </p>
                 <Link
                   to="/dashboard"
@@ -499,7 +499,7 @@ export default function LandingPage() {
                   <div className="w-10 h-10 rounded-xl bg-accent shadow-[0_0_20px_var(--accent)] overflow-hidden flex items-center justify-center">
                     <img src={LOGO_URL} alt="Logo" className="w-8 h-8 object-contain" />
                   </div>
-                  <span className="text-3xl font-bold tracking-tighter text-text-primary uppercase">ScholarAI</span>
+                  <span className="text-3xl font-bold tracking-tighter text-text-primary uppercase">Scholragx</span>
                 </div>
                 <p className="text-text-secondary text-base leading-relaxed">
                   Open-access Intelligent Academic Research Assistant. Precision-engineered for global research collaboration and secure knowledge management.

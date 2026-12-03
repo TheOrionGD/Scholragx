@@ -1,6 +1,6 @@
-# ScholarAI Platform - Quick Start Guide
+# Scholragx Platform - Quick Start Guide
 
-Get the ScholarAI AI-Powered Academic Business Intelligence Platform up and running in minutes!
+Get the Scholragx AI-Powered Academic Business Intelligence Platform up and running in minutes!
 
 ## 🚀 5-Minute Quick Start
 

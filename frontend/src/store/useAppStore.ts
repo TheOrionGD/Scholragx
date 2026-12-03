@@ -132,7 +132,7 @@ export const useAppStore = create<AppState>()(
       }),
     }),
     {
-      name: 'scholarai-v3-storage',
+      name: 'scholragx-v3-storage',
       partialize: (state) => ({
         darkMode: state.darkMode,
         language: state.language,

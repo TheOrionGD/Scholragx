@@ -1,4 +1,4 @@
-# ScholarAI Backend - FastAPI Production-Ready Monorepo
+# Scholragx Backend - FastAPI Production-Ready Monorepo
 
 ## Folder Structure
 

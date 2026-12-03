@@ -77,7 +77,7 @@ const HolographicInterface = () => {
               <MessageSquare size={16} />
            </div>
            <div>
-              <p className="text-[10px] font-bold text-text-primary tracking-tight">ScholarAI Assistant</p>
+              <p className="text-[10px] font-bold text-text-primary tracking-tight">Scholragx Assistant</p>
               <div className="flex items-center gap-1">
                  <div className="w-1 h-1 rounded-full bg-emerald-500" />
                  <span className="text-[7px] text-accent uppercase font-bold tracking-widest">Response Stream</span>

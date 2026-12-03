@@ -55,7 +55,7 @@ export default function ConceptGraph({ document, documentsList, onNodeSelect }: 
     const centerPaperId = document?.id || 'central-paper';
     const centerTitle = document?.title || 'Academic Intelligence Universe';
     const centerYear = document?.year || 2024;
-    const centerAuthors = document?.authors || ['ScholarAI Core'];
+    const centerAuthors = document?.authors || ['Scholragx Core'];
     const centerKeywords = document?.keywords || ['Artificial Intelligence', 'Semantic Mapping', 'Vector Databases'];
     const primaryDomain = centerKeywords[0] || 'Deep Learning';
 

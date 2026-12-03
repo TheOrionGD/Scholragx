@@ -1,7 +1,7 @@
 {
-  "name": "scholarai-scripts",
+  "name": "scholragx-scripts",
   "version": "1.0.0",
-  "description": "Utility scripts for ScholarAI platform",
+  "description": "Utility scripts for Scholragx platform",
   "type": "module",
   "dependencies": {
     "mongoose": "^8.0.0",

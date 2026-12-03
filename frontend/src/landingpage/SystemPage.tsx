@@ -45,7 +45,7 @@ const SystemPage: React.FC = () => {
               Command Deck & Legal <span className="text-accent">Framework</span>
             </FuturisticHeading>
             <p className="text-base md:text-xl text-text-secondary max-w-3xl leading-relaxed mt-4">
-              Comprehensive information about ScholarAI operations, neural security protocols, and architectural foundations.
+              Comprehensive information about Scholragx operations, neural security protocols, and architectural foundations.
             </p>
           </header>
 
@@ -59,7 +59,7 @@ const SystemPage: React.FC = () => {
                       <Cpu size={24} className="text-accent" /> Mission Intelligence
                     </h3>
                     <p className="text-base md:text-lg text-text-secondary leading-relaxed">
-                      ScholarAI is dedicated to democratizing advanced research intelligence. Our mission is to provide high-performance, open-access tools that enable researchers to navigate academic knowledge with unprecedented speed and precision.
+                      Scholragx is dedicated to democratizing advanced research intelligence. Our mission is to provide high-performance, open-access tools that enable researchers to navigate academic knowledge with unprecedented speed and precision.
                     </p>
                     <div className="p-6 rounded-2xl bg-accent/5 border-l-4 border-accent">
                       <p className="text-text-secondary text-sm leading-relaxed italic">
@@ -160,7 +160,7 @@ const SystemPage: React.FC = () => {
                     <div className="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity duration-700 hidden lg:block"><Shield size={120} /></div>
                     <p className="text-[10px] font-mono font-bold text-accent tracking-[0.4em] uppercase">LAST_UPDATE: 2026.04.25</p>
                     <p>
-                      ScholarAI respects the privacy of our users. Because we are designed for anonymous use, we do not require user registration or identification.
+                      Scholragx respects the privacy of our users. Because we are designed for anonymous use, we do not require user registration or identification.
                     </p>
                     <p>
                       Uploaded documents are processed solely for semantic analysis and stored locally on your infrastructure. We collect no personal information.
@@ -177,10 +177,10 @@ const SystemPage: React.FC = () => {
                     <div className="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity duration-700 hidden lg:block"><Lock size={120} /></div>
                     <p className="text-[10px] font-mono font-bold text-accent tracking-[0.4em] uppercase">STATUS: COMPLIANT</p>
                     <p>
-                      Users retain all rights to uploaded documents. ScholarAI claims no ownership over research papers or derived insights.
+                      Users retain all rights to uploaded documents. Scholragx claims no ownership over research papers or derived insights.
                     </p>
                     <p>
-                      Liability Disclosure: AI-generated insights should be verified against original sources. ScholarAI is not liable for research errors.
+                      Liability Disclosure: AI-generated insights should be verified against original sources. Scholragx is not liable for research errors.
                     </p>
                   </div>
                 </div>

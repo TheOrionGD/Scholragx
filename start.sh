@@ -1,8 +1,8 @@
 #!/bin/bash
-# ScholarAI Platform Startup Script
+# Scholragx Platform Startup Script
 
 echo "╔════════════════════════════════════════════════════════════════╗"
-echo "║  ScholarAI - AI-Powered Academic Business Intelligence Platform     ║"
+echo "║  Scholragx - AI-Powered Academic Business Intelligence Platform     ║"
 echo "║  Startup Script                                                ║"
 echo "╚════════════════════════════════════════════════════════════════╝"
 echo ""
@@ -85,7 +85,7 @@ echo ""
 
 # Display startup information
 echo "╔════════════════════════════════════════════════════════════════╗"
-echo "║  ScholarAI Platform is Ready!                                  ║"
+echo "║  Scholragx Platform is Ready!                                  ║"
 echo "╠════════════════════════════════════════════════════════════════╣"
 echo "║  Frontend:  http://localhost:3033                              ║"
 echo "║  Backend:   http://localhost:2022                              ║"

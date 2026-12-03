@@ -66,7 +66,7 @@ const sections = [
       - Security: We use industry-standard encryption and security measures to protect your data.
       - Your Rights: You can access, delete, or export your data at any time through your account settings.
       
-      Last updated: [Current Date]. Contact support@scholarai.com for questions.
+      Last updated: [Current Date]. Contact support@scholragx.com for questions.
     `
   },
   {
@@ -74,9 +74,9 @@ const sections = [
     title: 'Terms of Service',
     icon: Scale,
     content: `
-      By using ScholarAI, you agree to these Terms of Service.
+      By using Scholragx, you agree to these Terms of Service.
       
-      - Service Description: ScholarAI provides AI-powered analysis of academic documents. We process uploaded PDFs to generate summaries, insights, and comparisons.
+      - Service Description: Scholragx provides AI-powered analysis of academic documents. We process uploaded PDFs to generate summaries, insights, and comparisons.
       - User Responsibilities: You must only upload documents you have rights to use. Do not upload copyrighted material without permission.
       - Account Termination: We may suspend accounts for violation of terms or abuse of service.
       - No Warranty: Service provided "as is". We strive for accuracy but AI analysis may contain errors.
@@ -112,7 +112,7 @@ export default function DocumentationPage() {
             <div className="w-10 h-10 bg-gold-main rounded-xl flex items-center justify-center text-[#0E0E10] shadow-lg shadow-gold-main/20 border border-gold-main/10 group-hover:scale-105 transition-transform">
               <GraduationCap size={24} />
             </div>
-            <span className="font-bold text-2xl tracking-tight text-text-primary">ScholarAI</span>
+            <span className="font-bold text-2xl tracking-tight text-text-primary">Scholragx</span>
           </Link>
           <Link to="/" className="flex items-center gap-2 text-text-muted hover:text-gold-main font-bold transition-all uppercase tracking-widest text-xs">
             <ArrowLeft size={16} />
@@ -167,7 +167,7 @@ export default function DocumentationPage() {
             >
               <h1 className="text-4xl font-bold text-text-primary mb-6 tracking-tight text-glow-red">Platform Documentation</h1>
               <p className="text-lg text-text-muted leading-relaxed font-medium">
-                Welcome to the ScholarAI documentation. Learn how to leverage our advanced AI tools to accelerate your research workflow.
+                Welcome to the Scholragx documentation. Learn how to leverage our advanced AI tools to accelerate your research workflow.
               </p>
             </motion.div>
 
@@ -212,7 +212,7 @@ export default function DocumentationPage() {
               </div>
               <h2 className="text-4xl font-bold mb-6 relative z-10 tracking-tight">Ready to start your research?</h2>
               <p className="text-[#0E0E10]/70 mb-10 max-w-xl mx-auto relative z-10 font-bold uppercase tracking-widest text-sm">
-                Join thousands of researchers who are already using ScholarAI to transform their academic workflows.
+                Join thousands of researchers who are already using Scholragx to transform their academic workflows.
               </p>
               <Link 
                 to="/login" 
@@ -228,7 +228,7 @@ export default function DocumentationPage() {
       {/* Footer */}
       <footer className="bg-bg-secondary border-t border-silver-muted/10 py-12">
         <div className="max-w-7xl mx-auto px-6 text-center">
-          <p className="text-text-muted font-bold uppercase tracking-[0.3em] text-[10px]">© 2026 ScholarAI. All rights reserved.</p>
+          <p className="text-text-muted font-bold uppercase tracking-[0.3em] text-[10px]">© 2026 Scholragx. All rights reserved.</p>
         </div>
       </footer>
     </div>

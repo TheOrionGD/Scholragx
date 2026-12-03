@@ -1,4 +1,4 @@
-# ScholarAI — Advanced Research Assistant System
+# Scholragx — Advanced Research Assistant System
 
 [![ML-CI](https://github.com/OrionGD/ARAS/actions/workflows/ml-ci.yml/badge.svg)](https://github.com/OrionGD/ARAS/actions/workflows/ml-ci.yml)
 [![Version](https://img.shields.io/badge/version-1.1-blue.svg)](https://github.com/OrionGD/ARAS)
@@ -8,13 +8,13 @@
 
 > **The Intelligent Retrieval-Augmented Generation (RAG) platform for modern researchers.**
 
-ScholarAI (Advanced Research Assistant System) is a production-grade academic research platform designed to transform how scholars process, analyze, and synthesize academic literature. By combining state-of-the-art Large Language Models (LLMs) with high-performance vector search, ScholarAI converts static PDF libraries into dynamic, queryable knowledge ecosystems.
+Scholragx (Advanced Research Assistant System) is a production-grade academic research platform designed to transform how scholars process, analyze, and synthesize academic literature. By combining state-of-the-art Large Language Models (LLMs) with high-performance vector search, Scholragx converts static PDF libraries into dynamic, queryable knowledge ecosystems.
 
 ---
 
 ## 🎥 Product Demo
 
-Experience ScholarAI in action. Watch how we transform a raw PDF into a structured knowledge base in seconds.
+Experience Scholragx in action. Watch how we transform a raw PDF into a structured knowledge base in seconds.
 
 <div align="center">
   <iframe width="100%" height="450" src="https://drive.google.com/file/d/1X_dii7xIoHoU8KONFGrmpKPKAnS30bSL/preview" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
@@ -26,7 +26,7 @@ Experience ScholarAI in action. Watch how we transform a raw PDF into a structur
 
 1. [Executive Summary](#-executive-summary)
 2. [Problem Statement](#-problem-statement)
-3. [The ScholarAI Solution](#-the-scholarai-solution)
+3. [The Scholragx Solution](#-the-scholragx-solution)
 4. [Core Features](#-core-features)
     - [Intelligent Ingestion](#intelligent-ingestion)
     - [Semantic Search](#semantic-search)
@@ -64,9 +64,9 @@ Experience ScholarAI in action. Watch how we transform a raw PDF into a structur
 
 ## 📖 Executive Summary
 
-ScholarAI is an advanced AI-driven research assistant designed to meet the rigorous demands of modern academia. In an era where information grows at an exponential rate, researchers often struggle to keep pace with the sheer volume of new publications in their fields. ScholarAI provides a comprehensive, centralized platform that leverages the latest advancements in Artificial Intelligence to automate the most time-consuming aspects of the research workflow.
+Scholragx is an advanced AI-driven research assistant designed to meet the rigorous demands of modern academia. In an era where information grows at an exponential rate, researchers often struggle to keep pace with the sheer volume of new publications in their fields. Scholragx provides a comprehensive, centralized platform that leverages the latest advancements in Artificial Intelligence to automate the most time-consuming aspects of the research workflow.
 
-The system is built on a microservices architecture, ensuring that each component—from the high-performance Python ML engine to the responsive React frontend—can scale independently. At its core, ScholarAI implements a state-of-the-art RAG (Retrieval-Augmented Generation) pipeline, which ensures that all AI-generated insights are grounded in the user's specific document library, drastically reducing the risk of hallucinations and providing verifiable citations for every claim.
+The system is built on a microservices architecture, ensuring that each component—from the high-performance Python ML engine to the responsive React frontend—can scale independently. At its core, Scholragx implements a state-of-the-art RAG (Retrieval-Augmented Generation) pipeline, which ensures that all AI-generated insights are grounded in the user's specific document library, drastically reducing the risk of hallucinations and providing verifiable citations for every claim.
 
 ---
 
@@ -83,9 +83,9 @@ The volume of academic literature is doubling every few years in many scientific
 
 ---
 
-## ✅ The ScholarAI Solution
+## ✅ The Scholragx Solution
 
-ScholarAI addresses these challenges by providing a "Second Brain" for researchers.
+Scholragx addresses these challenges by providing a "Second Brain" for researchers.
 
 ### The RAG Advantage
 By implementing **Retrieval-Augmented Generation**, we ensure that the AI doesn't just "remember" what it was trained on, but "reads" your specific documents to answer your questions.
@@ -419,5 +419,5 @@ This project is licensed under the **MIT License**.
 
 ---
 
-© 2026 ScholarAI Development Team. 
+© 2026 Scholragx Development Team. 
 *Building the future of research, one chunk at a time.*

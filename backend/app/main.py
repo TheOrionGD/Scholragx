@@ -1,5 +1,5 @@
 """
-ScholarAI - AI-Powered Academic Business Intelligence Platform
+Scholragx - AI-Powered Academic Business Intelligence Platform
 Main application entry point (Open Access)
 """
 import logging
@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 async def lifespan(app: FastAPI):
     """Handle startup and shutdown events"""
     # Startup
-    logger.info("Starting ScholarAI application")
+    logger.info("Starting Scholragx application")
     try:
         await connect_to_mongo()
         logger.info("Connected to MongoDB")
@@ -63,7 +63,7 @@ async def lifespan(app: FastAPI):
     cleanup_task.cancel()
     
     # Shutdown
-    logger.info("Shutting down ScholarAI application")
+    logger.info("Shutting down Scholragx application")
     try:
         await close_mongo_connection()
         logger.info("Disconnected from MongoDB")
@@ -79,7 +79,7 @@ async def lifespan(app: FastAPI):
 
 # Create FastAPI app with lifespan
 app = FastAPI(
-    title="ScholarAI API - Open Access",
+    title="Scholragx API - Open Access",
     description="AI-Powered Academic Business Intelligence Platform",
     version="1.0.0",
     lifespan=lifespan,
@@ -109,7 +109,7 @@ app.include_router(support.router, prefix="/api/support", tags=["Support"])
 async def root():
     """Root endpoint"""
     return {
-        "message": "Welcome to ScholarAI API",
+        "message": "Welcome to Scholragx API",
         "version": "1.0.0",
         "documentation": "/docs"
     }
@@ -120,7 +120,7 @@ async def health_check():
     """Health check endpoint"""
     return {
         "status": "healthy",
-        "service": "ScholarAI API"
+        "service": "Scholragx API"
     }
 
 

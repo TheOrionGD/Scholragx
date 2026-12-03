@@ -1,15 +1,15 @@
 @echo off
 setlocal enabledelayedexpansion
 
-REM ScholarAI - Advanced Research Analysis System
+REM Scholragx - Advanced Research Analysis System
 REM Startup Script (Windows)
 
 set VERSION=1.2.0
-set LOG_PREFIX=[ScholarAI]
+set LOG_PREFIX=[Scholragx]
 
 echo.
 echo    ***************************************************
-echo    *  ScholarAI - Advanced Research Analysis System  *
+echo    *  Scholragx - Advanced Research Analysis System  *
 echo    *  System Version: %VERSION%                     *
 echo    *  Diagnostic Startup Protocol Initialized         *
 echo    ***************************************************
@@ -48,19 +48,19 @@ if not exist "backend\.env" (
     echo %LOG_PREFIX% Backend environment configuration detected.
 )
 
-if not exist "backend\ScholarAI\Scripts\activate.bat" (
-    echo %LOG_PREFIX% ERROR: Virtual environment 'ScholarAI' not found in /backend.
-    echo %LOG_PREFIX% Please run 'python -m venv ScholarAI' and install requirements.
+if not exist "backend\Scholragx\Scripts\activate.bat" (
+    echo %LOG_PREFIX% ERROR: Virtual environment 'Scholragx' not found in /backend.
+    echo %LOG_PREFIX% Please run 'python -m venv Scholragx' and install requirements.
     pause
     exit /b 1
 )
 
 cd backend
 echo %LOG_PREFIX% Activating Virtual Environment...
-call ScholarAI\Scripts\activate.bat
+call Scholragx\Scripts\activate.bat
 
 echo %LOG_PREFIX% Starting Uvicorn Server (Port 2022)...
-start "ScholarAI Backend" cmd /k "title ScholarAI_Backend && uvicorn app.main:app --reload --host 0.0.0.0 --port 2022"
+start "Scholragx Backend" cmd /k "title Scholragx_Backend && uvicorn app.main:app --reload --host 0.0.0.0 --port 2022"
 
 echo %LOG_PREFIX% Waiting for backend synchronization (10s)...
 timeout /t 10 /nobreak > nul
@@ -82,7 +82,7 @@ if not exist "node_modules" (
 )
 
 echo %LOG_PREFIX% Starting Vite Development Server...
-start "ScholarAI Frontend" cmd /k "title ScholarAI_Frontend && npm run dev"
+start "Scholragx Frontend" cmd /k "title Scholragx_Frontend && npm run dev"
 
 REM --- STEP 4: SYSTEM READINESS ---
 echo.

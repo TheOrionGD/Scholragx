@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     question: 'Can I share my library with colleagues?',
-    answer: 'Yes, ScholarAI is designed for collaborative intelligence. You can export research insights or share local collection access.'
+    answer: 'Yes, Scholragx is designed for collaborative intelligence. You can export research insights or share local collection access.'
   },
   {
     question: 'What AI models do you use?',
@@ -55,7 +55,7 @@ const faqs = [
 const GUEST_USER = {
   id: 'guest_user',
   name: 'Guest Researcher',
-  email: 'guest@scholarai.com',
+  email: 'guest@scholragx.com',
   role: 'ADMIN'
 };
 
@@ -143,7 +143,7 @@ export default function SupportPage() {
               How can we <span className="text-accent">help?</span>
             </FuturisticHeading>
             <p className="text-base lg:text-xl text-text-secondary max-w-2xl mx-auto leading-relaxed mt-4 lg:mt-8">
-              Our engineering team is here to help you get the most out of ScholarAI. Choose a secure uplink below or browse the archives.
+              Our engineering team is here to help you get the most out of Scholragx. Choose a secure uplink below or browse the archives.
             </p>
           </motion.div>
         </div>
@@ -326,7 +326,7 @@ export default function SupportPage() {
              <div className="w-8 h-8 rounded-lg bg-accent shadow-[0_0_15px_var(--accent)] flex items-center justify-center">
                 <Terminal size={18} className="text-primary-foreground" />
              </div>
-             <span className="text-xl font-bold tracking-tighter text-text-primary uppercase">ScholarAI</span>
+             <span className="text-xl font-bold tracking-tighter text-text-primary uppercase">Scholragx</span>
           </div>
           <p className="text-text-muted font-mono font-bold uppercase tracking-[0.4em] text-[10px]">© 2026 SCHOLAR_AI // ALL_RIGHTS_RESERVED</p>
         </div>

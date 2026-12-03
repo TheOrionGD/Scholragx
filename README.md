@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎓 ScholarAI
+# 🎓 Scholragx
 
 ```text
   ____       _           _               _    ___ 
@@ -26,7 +26,7 @@
 ## 📖 Developer Story
 
 ### Why We Built It
-The academic landscape is overwhelming. Researchers, students, and educators spend countless hours manually parsing through dense research papers, struggling to find relevant information, summarize findings, and connect concepts across multiple documents. We built ScholarAI to solve this exact problem. Our goal was to create an intelligent system capable of understanding complex academic texts, enabling rapid knowledge retrieval, and ultimately accelerating the research process.
+The academic landscape is overwhelming. Researchers, students, and educators spend countless hours manually parsing through dense research papers, struggling to find relevant information, summarize findings, and connect concepts across multiple documents. We built Scholragx to solve this exact problem. Our goal was to create an intelligent system capable of understanding complex academic texts, enabling rapid knowledge retrieval, and ultimately accelerating the research process.
 
 ### Who We Are
 We are a dedicated team of student developers passionate about leveraging artificial intelligence to solve real-world educational challenges. This project was developed as a comprehensive semester project, demonstrating our ability to architect and deploy complex, full-stack AI applications.
@@ -62,7 +62,7 @@ We adopted a modern, decoupled architecture. The backend is powered by Python an
 4.  **Cloud Deployment:** Fully containerized Kubernetes deployment for high availability.
 
 ### Developer Message
-> *"Building ScholarAI has been an incredible journey. We pushed the boundaries of what we thought was possible within a single semester. We hope this system serves as a powerful tool for anyone navigating the complex world of academic research. Dive in, explore the code, and feel free to contribute!"* — The ScholarAI Team
+> *"Building Scholragx has been an incredible journey. We pushed the boundaries of what we thought was possible within a single semester. We hope this system serves as a powerful tool for anyone navigating the complex world of academic research. Dive in, explore the code, and feel free to contribute!"* — The Scholragx Team
 
 ---
 
@@ -90,7 +90,7 @@ We adopted a modern, decoupled architecture. The backend is powered by Python an
 
 ## 🌟 Project Overview
 
-**ScholarAI** is a comprehensive Web Application and AI Platform designed specifically for the academic and research community. It acts as an intelligent assistant, enabling users to interact directly with their research documents through advanced natural language processing.
+**Scholragx** is a comprehensive Web Application and AI Platform designed specifically for the academic and research community. It acts as an intelligent assistant, enabling users to interact directly with their research documents through advanced natural language processing.
 
 ### Industry Domain
 EdTech, Academic Research, Artificial Intelligence.
@@ -154,7 +154,7 @@ The project utilizes a modern, robust, and highly scalable technology stack.
 
 ## 🏗 System Architecture
 
-ScholarAI follows a modern client-server architecture with specialized micro-services for handling AI inference and document processing.
+Scholragx follows a modern client-server architecture with specialized micro-services for handling AI inference and document processing.
 
 ### High-Level Architecture Diagram
 
@@ -255,7 +255,7 @@ flowchart TD
 The project is structured as a monorepo containing both the frontend and backend applications.
 
 ```text
-ScholarAI-AcademicAssistant/
+Scholragx/
 │
 ├── backend/                  # Python FastAPI Backend
 │   ├── app/                  # Application Logic
@@ -295,7 +295,7 @@ ScholarAI-AcademicAssistant/
 
 ## 🚀 Installation & Setup
 
-Follow these comprehensive steps to set up the ScholarAI development environment on your local machine.
+Follow these comprehensive steps to set up the Scholragx development environment on your local machine.
 
 ### Prerequisites
 
@@ -309,8 +309,8 @@ Ensure you have the following installed on your system:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/godfrey/ScholarAI-AcademicAssistant.git
-cd ScholarAI-AcademicAssistant
+git clone https://github.com/godfrey/Scholragx.git
+cd Scholragx
 ```
 
 ### Step 2: Backend Setup
@@ -386,7 +386,7 @@ Create a file named `.env` in the `backend/` directory.
 
 ```ini
 # Server Configuration
-PROJECT_NAME="ScholarAI API"
+PROJECT_NAME="Scholragx API"
 VERSION="1.0.0"
 API_PREFIX="/api"
 PORT=2022
@@ -399,7 +399,7 @@ ACCESS_TOKEN_EXPIRE_MINUTES=1440 # 24 hours
 
 # Database Configuration
 MONGODB_URL="mongodb://localhost:27017"
-MONGODB_DB_NAME="scholarai_db"
+MONGODB_DB_NAME="scholragx_db"
 
 # Redis Configuration (For ARQ)
 REDIS_URL="redis://localhost:6379/0"
@@ -431,7 +431,7 @@ VITE_ENABLE_ANALYTICS=false
 
 ## 📚 API Documentation
 
-ScholarAI provides a comprehensive RESTful API. Below is a subset of the critical endpoints. The full interactive Swagger documentation is automatically generated by FastAPI and can be accessed at `http://localhost:2022/docs` when the backend is running.
+Scholragx provides a comprehensive RESTful API. Below is a subset of the critical endpoints. The full interactive Swagger documentation is automatically generated by FastAPI and can be accessed at `http://localhost:2022/docs` when the backend is running.
 
 You can also view the complete specification in the `openapi.yaml` file located in the project root.
 
@@ -523,7 +523,7 @@ Sends a question related to a specific document.
 
 ## 🚢 Deployment Guide
 
-This section outlines how to deploy ScholarAI to a production environment.
+This section outlines how to deploy Scholragx to a production environment.
 
 ### Dockerized Deployment (Recommended)
 
@@ -680,7 +680,7 @@ npm run lint
 
 ## 🤝 Contributing
 
-We welcome contributions to ScholarAI!
+We welcome contributions to Scholragx!
 
 1.  Fork the repository.
 2.  Create a feature branch: `git checkout -b feature/amazing-feature`.
@@ -724,5 +724,5 @@ A: The system utilizes `PyMuPDF` and `pytesseract` to attempt text extraction, b
 ---
 
 <div align="center">
-  <i>ScholarAI Team. Innovate Build Impact!</i>
+  <i>Scholragx Team. Innovate Build Impact!</i>
 </div>

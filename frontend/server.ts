@@ -20,7 +20,7 @@ const UPLOAD_DIR = path.resolve(__dirname, 'uploads');
 const LOG_PREFIX = '[Gateway]';
 
 console.log('\n============================================================');
-console.log('🚀 ScholarAI Gateway Server Starting...');
+console.log('🚀 Scholragx Gateway Server Starting...');
 console.log(`📅 Time: ${new Date().toLocaleString()}`);
 console.log(`🌍 Environment: ${ENV}`);
 console.log('============================================================\n');
@@ -147,7 +147,7 @@ async function startServer() {
 
   app.listen(PORT, '0.0.0.0', () => {
     console.log('\n============================================================');
-    console.log('✅ SYSTEM READY - ScholarAI Gateway Online');
+    console.log('✅ SYSTEM READY - Scholragx Gateway Online');
     console.log(`🌐 Local URL:   http://localhost:${PORT}`);
     console.log(`📡 Backend:     ${BACKEND_PROXY}`);
     console.log(`🛠️  Environment: ${ENV}`);

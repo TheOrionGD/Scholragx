@@ -38,10 +38,10 @@ const DOCS_CONTENT: Record<string, { title: string; content: string; icon: any }
     content: `
 # API Reference
 
-The ScholarAI API allows you to interact with the neural research engine programmatically.
+The Scholragx API allows you to interact with the neural research engine programmatically.
 
 ## Authentication
-ScholarAI uses session-based authentication for security. No API keys are required for local deployments.
+Scholragx uses session-based authentication for security. No API keys are required for local deployments.
 
 ## Endpoints
 
@@ -68,7 +68,7 @@ Query your research library using natural language.
     content: `
 # Operator Manual
 
-Welcome to the ScholarAI Command Terminal. This guide will help you master the research workflow.
+Welcome to the Scholragx Command Terminal. This guide will help you master the research workflow.
 
 ## Getting Started
 1. **Initialize Library**: Upload your research PDFs via the Dashboard.
@@ -86,7 +86,7 @@ Welcome to the ScholarAI Command Terminal. This guide will help you master the r
     content: `
 # Neural Pipeline Architecture
 
-ScholarAI is built on a high-performance RAG (Retrieval-Augmented Generation) pipeline.
+Scholragx is built on a high-performance RAG (Retrieval-Augmented Generation) pipeline.
 
 ## Component Stack
 - **Ingestion**: \`pypdf\` + \`tesseract\` OCR fallback.

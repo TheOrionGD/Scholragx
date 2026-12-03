@@ -48,7 +48,7 @@ const HeroSection: React.FC = () => {
             variants={{ hidden: { opacity: 0, y: 20 }, show: { opacity: 1, y: 0 } }}
             className="text-lg md:text-xl text-text-secondary leading-relaxed max-w-lg mx-auto lg:mx-0"
           >
-            ScholarAI is an open-access research platform. Upload PDFs, get AI-powered analysis, search semantically across your library, and chat with your papers through RAG.
+            Scholragx is an open-access research platform. Upload PDFs, get AI-powered analysis, search semantically across your library, and chat with your papers through RAG.
           </motion.p>
 
           <motion.div

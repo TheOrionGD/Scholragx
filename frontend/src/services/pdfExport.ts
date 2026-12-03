@@ -100,7 +100,7 @@ export const pdfExportService = {
       pdf.rect(margin, 12, 10, 1.5, 'F'); // Decorative rectangle
 
       pdf.setTextColor(...colors.textMuted);
-      pdf.text('SCHOLARAI DEEP INTELLIGENCE REPORT', margin + 12, 15.5);
+      pdf.text('SCHOLRAGX DEEP INTELLIGENCE REPORT', margin + 12, 15.5);
       
       pdf.setFont('helvetica', 'normal');
       pdf.setFontSize(8);
@@ -197,7 +197,7 @@ export const pdfExportService = {
     pdf.setFont('helvetica', 'bold');
     pdf.setFontSize(10);
     pdf.setTextColor(...colors.emerald);
-    pdf.text('SCHOLARAI DEEP INTELLIGENCE ENGINE', margin, 32);
+    pdf.text('SCHOLRAGX DEEP INTELLIGENCE ENGINE', margin, 32);
 
     pdf.setFont('helvetica', 'normal');
     pdf.setFontSize(8);
@@ -311,7 +311,7 @@ export const pdfExportService = {
     pdf.setFont('helvetica', 'bold');
     pdf.setFontSize(7.5);
     pdf.setTextColor(...colors.textMuted);
-    pdf.text('CONFIDENTIAL // SCHOLARAI INTERNAL DISTRIBUTION ONLY // LEVEL 1 SECURITIES', pageWidth / 2, pageHeight - 12, { align: 'center' });
+    pdf.text('CONFIDENTIAL // SCHOLRAGX INTERNAL DISTRIBUTION ONLY // LEVEL 1 SECURITIES', pageWidth / 2, pageHeight - 12, { align: 'center' });
 
     // ==========================================
     // PAGE 2: THE ANALYTICS DASHBOARD & SUMMARY

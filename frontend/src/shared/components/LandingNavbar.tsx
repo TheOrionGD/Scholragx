@@ -91,11 +91,11 @@ export default function LandingNavbar() {
                <div className="w-10 h-10 rounded-xl bg-accent shadow-[0_0_20px_var(--color-accent-glow)] flex items-center justify-center transition-transform group-hover:scale-110 overflow-hidden">
                  <img 
                    src={LOGO_URL} 
-                   alt="ScholarAI Logo" 
+                   alt="Scholragx Logo" 
                    className="w-8 h-8 object-contain"
                  />
                </div>
-               <span className="text-2xl font-bold tracking-tighter text-text-primary uppercase group-hover:text-accent transition-colors">ScholarAI</span>
+               <span className="text-2xl font-bold tracking-tighter text-text-primary uppercase group-hover:text-accent transition-colors">Scholragx</span>
             </Link>
 
             {/* Desktop Nav */}

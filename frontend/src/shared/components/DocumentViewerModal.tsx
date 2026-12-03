@@ -69,7 +69,7 @@ export default function DocumentViewerModal({ isOpen, onClose, documentId }: Doc
   const handleDownload = () => {
     if (documentId) {
        const cleanBase = API_BASE_URL.replace(/\/$/, '');
-       window.open(`${cleanBase}/documents/${documentId}/download?sessionId=${localStorage.getItem('scholarai_session_id') || 'public'}`, '_blank');
+       window.open(`${cleanBase}/documents/${documentId}/download?sessionId=${localStorage.getItem('scholragx_session_id') || 'public'}`, '_blank');
     }
   };
 

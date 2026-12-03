@@ -2,7 +2,7 @@ import axios, { AxiosInstance, AxiosError } from 'axios';
 import { toast } from 'sonner';
 
 /**
- * ScholarAI Open Access API Client
+ * Scholragx Open Access API Client
  */
 
 export const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:2022/api';
@@ -18,10 +18,10 @@ const apiClient: AxiosInstance = axios.create({
 
 // ─── Session ID Helper ────────────────────────────────────────────────────────
 export const getSessionId = () => {
-  let sid = sessionStorage.getItem('scholarai_session_id');
+  let sid = sessionStorage.getItem('scholragx_session_id');
   if (!sid) {
     sid = 'sess_' + Math.random().toString(36).substring(2, 10) + '_' + Date.now().toString(36);
-    sessionStorage.setItem('scholarai_session_id', sid);
+    sessionStorage.setItem('scholragx_session_id', sid);
   }
   return sid;
 };

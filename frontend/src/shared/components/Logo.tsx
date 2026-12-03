@@ -6,7 +6,7 @@ export const LOGO_URL = logoAsset;
 interface LogoProps {
   /** Controls the rendered height of the logo image */
   size?: 'sm' | 'md' | 'lg' | 'xl' | 'xxl';
-  /** Whether to render the "ScholarAI" wordmark beside the logo */
+  /** Whether to render the "Scholragx" wordmark beside the logo */
   showText?: boolean;
   /** Extra classes on the wrapping flex container */
   className?: string;
@@ -19,7 +19,7 @@ interface LogoProps {
 }
 
 /**
- * Reusable ScholarAI brand logo component.
+ * Reusable Scholragx brand logo component.
  */
 export default function Logo({
   size = 'md',
@@ -52,7 +52,7 @@ export default function Logo({
     >
       <img
         src={LOGO_URL}
-        alt="ScholarAI logo"
+        alt="Scholragx logo"
         className={cn('w-auto object-contain', sizeClass, imgClassName)}
         draggable={false}
       />
@@ -64,7 +64,7 @@ export default function Logo({
             textClassName,
           )}
         >
-          ScholarAI
+          Scholragx
         </span>
       )}
     </div>

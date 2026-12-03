@@ -1,6 +1,6 @@
 TITLE: NEURAL VECTOR ALIGNMENTS IN DEEP CONTEXTUALIZED ACADEMIC TRANSFORMERS: AN EMPIRICAL ANALYSIS OF KNOWLEDGE RETRIEVAL LATENCY
 
-AUTHORS: Dr. Elizabeth Vance, Prof. Marcus Thorne, Dr. Sarah Jenkins (Operations Lab, ScholarAI Institute)
+AUTHORS: Dr. Elizabeth Vance, Prof. Marcus Thorne, Dr. Sarah Jenkins (Operations Lab, Scholragx Institute)
 
 PUBLICATION YEAR: 2026
 

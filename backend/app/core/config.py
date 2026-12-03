@@ -1,5 +1,5 @@
 """
-Core configuration for ScholarAI platform
+Core configuration for Scholragx platform
 """
 import os
 from typing import Optional, List, Union
@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     """Application settings loaded from environment variables"""
     
     # App Settings
-    app_name: str = "ScholarAI"
+    app_name: str = "Scholragx"
     debug: bool = False
     
     # API Keys
@@ -23,7 +23,7 @@ class Settings(BaseSettings):
     
     # Database
     mongodb_uri: str = "mongodb://localhost:27017"
-    database_name: str = "scholarai_db"
+    database_name: str = "scholragx_db"
     
     # Redis
     redis_host: str = "localhost"
@@ -73,7 +73,7 @@ class Settings(BaseSettings):
     vector_top_k: int = 5  # Number of chunks to retrieve
     
     # Admin
-    admin_email: str = "admin@scholarai.ai"
+    admin_email: str = "admin@scholragx.ai"
     
     @property
     def gemini_chat_model(self):

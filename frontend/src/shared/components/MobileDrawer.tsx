@@ -66,7 +66,7 @@ export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
                  <div className="w-8 h-8 rounded-lg bg-accent shadow-[0_0_15px_var(--color-accent-glow)] flex items-center justify-center">
                     <Zap size={16} className="text-primary-foreground" />
                  </div>
-                 <span className="text-sm font-bold text-text-primary uppercase tracking-widest">ScholarAI</span>
+                 <span className="text-sm font-bold text-text-primary uppercase tracking-widest">Scholragx</span>
               </div>
               <button
                 onClick={onClose}
